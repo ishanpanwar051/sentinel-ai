@@ -189,9 +189,21 @@ function SentinelAppShell() {
   };
 
   const statusColor =
-    apiStatus === "ok" ? "bg-emerald-500" : apiStatus === "checking" ? "bg-amber-400 animate-pulse" : "bg-red-500";
+    apiStatus === "ok"
+      ? "bg-emerald-500"
+      : apiStatus === "checking"
+        ? "bg-amber-400 animate-pulse"
+        : apiStatus === "unset"
+          ? "bg-blue-400"
+          : "bg-red-500";
   const statusLabel =
-    apiStatus === "ok" ? "Online" : apiStatus === "checking" ? "Connecting..." : apiStatus === "unset" ? "Connect" : "Offline";
+    apiStatus === "ok"
+      ? "Online"
+      : apiStatus === "checking"
+        ? "Connecting..."
+        : apiStatus === "unset"
+          ? "Preview Mode"
+          : "Offline";
 
   return (
     <div className="min-h-screen flex bg-[var(--sx-bg)] text-[var(--sx-text)]">
@@ -437,6 +449,35 @@ function SentinelAppShell() {
                 {regOkMsg && (
                   <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
                     {regOkMsg}
+                  </div>
+                )}
+                {!apiUrl && (
+                  <div className="rounded-xl border border-blue-500/30 bg-blue-500/10 px-3 py-2.5 text-[11.5px] leading-relaxed text-blue-700 dark:text-blue-200">
+                    <div className="font-semibold">Frontend Preview — Connect API for Live Scoring</div>
+                    <p className="mt-0.5 opacity-90">
+                      Calibrated XGBoost (<span className="font-mono">0.981 PR-AUC</span>,{" "}
+                      <span className="font-mono">0.952 F1</span> on 20k simulated rows). Run locally via Docker or
+                      deploy <span className="font-mono">render.yaml</span>, then click{" "}
+                      <button
+                        type="button"
+                        className="underline font-medium cursor-pointer"
+                        onClick={() => {
+                          setDraftApiUrl(apiUrl);
+                          setShowSettings(true);
+                        }}
+                      >
+                        Preview Mode
+                      </button>{" "}
+                      above to connect.{" "}
+                      <a
+                        href="https://github.com/ishanpanwar051/sentinel-ai"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="underline font-medium"
+                      >
+                        GitHub Setup
+                      </a>
+                    </p>
                   </div>
                 )}
                 {loginErr && <ErrorBanner message={loginErr} />}
