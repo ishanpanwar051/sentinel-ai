@@ -1,0 +1,383 @@
+{
+  "generated_at": "2026-12-25T11:50:29.287184+00:00",
+  "dataset_name": "operational_transactions_demo",
+  "is_synthetic": true,
+  "total_rows": 20000,
+  "column_count": 17,
+  "duplicate_summary": {
+    "exact_duplicate_rows": 0,
+    "duplicate_pct": 0.0
+  },
+  "fraud_count": 560,
+  "genuine_count": 19440,
+  "fraud_rate": 0.028,
+  "imbalance_ratio": 34.71,
+  "missing_values": {
+    "merchant_category": {
+      "missing_count": 112,
+      "missing_pct": 0.56,
+      "fraud_missing_pct": 0.357,
+      "genuine_missing_pct": 0.566
+    },
+    "device_info": {
+      "missing_count": 168,
+      "missing_pct": 0.84,
+      "fraud_missing_pct": 0.893,
+      "genuine_missing_pct": 0.838
+    }
+  },
+  "amount_statistics": {
+    "column": "amount",
+    "overall_mean": 112.62,
+    "overall_std": 148.39,
+    "overall_min": 2.09,
+    "overall_q25": 44.45,
+    "overall_median": 75.98,
+    "overall_q75": 130.91,
+    "overall_p95": 300.99,
+    "overall_p99": 706.66,
+    "overall_max": 3624.03,
+    "skewness": 7.388,
+    "iqr_outlier_count": 1338,
+    "iqr_outlier_pct": 6.69,
+    "fraud_mean": 523.89,
+    "fraud_median": 376.0,
+    "fraud_p95": 1647.12,
+    "genuine_mean": 100.78,
+    "genuine_median": 75.27
+  },
+  "numeric_statistics": {
+    "amount": {
+      "mean": 112.6227,
+      "std": 148.3888,
+      "min": 2.09,
+      "median": 75.98,
+      "max": 3624.03
+    }
+  },
+  "target_correlations": [
+    {
+      "feature": "amount",
+      "correlation_with_target": 0.47042,
+      "abs_correlation": 0.47042
+    }
+  ],
+  "correlation_matrix": {
+    "amount": {
+      "amount": 1.0,
+      "is_fraud": 0.4704
+    },
+    "is_fraud": {
+      "amount": 0.4704,
+      "is_fraud": 1.0
+    }
+  },
+  "categorical_breakdowns": {
+    "payment_method": [
+      {
+        "category": "credit_card",
+        "total_count": 9502,
+        "fraud_count": 339,
+        "fraud_rate": 0.03568
+      },
+      {
+        "category": "wire_transfer",
+        "total_count": 383,
+        "fraud_count": 89,
+        "fraud_rate": 0.23238
+      },
+      {
+        "category": "crypto_gateway",
+        "total_count": 215,
+        "fraud_count": 63,
+        "fraud_rate": 0.29302
+      },
+      {
+        "category": "digital_wallet",
+        "total_count": 4562,
+        "fraud_count": 51,
+        "fraud_rate": 0.01118
+      },
+      {
+        "category": "debit_card",
+        "total_count": 5338,
+        "fraud_count": 18,
+        "fraud_rate": 0.00337
+      }
+    ],
+    "merchant_category": [
+      {
+        "category": "digital_goods",
+        "total_count": 1408,
+        "fraud_count": 233,
+        "fraud_rate": 0.16548
+      },
+      {
+        "category": "electronics",
+        "total_count": 1770,
+        "fraud_count": 174,
+        "fraud_rate": 0.09831
+      },
+      {
+        "category": "crypto_exchange",
+        "total_count": 439,
+        "fraud_count": 71,
+        "fraud_rate": 0.16173
+      },
+      {
+        "category": "luxury_retail",
+        "total_count": 649,
+        "fraud_count": 62,
+        "fraud_rate": 0.09553
+      },
+      {
+        "category": "retail",
+        "total_count": 3472,
+        "fraud_count": 18,
+        "fraud_rate": 0.00518
+      },
+      {
+        "category": "MISSING",
+        "total_count": 112,
+        "fraud_count": 2,
+        "fraud_rate": 0.01786
+      },
+      {
+        "category": "groceries",
+        "total_count": 4624,
+        "fraud_count": 0,
+        "fraud_rate": 0.0
+      },
+      {
+        "category": "restaurants",
+        "total_count": 3867,
+        "fraud_count": 0,
+        "fraud_rate": 0.0
+      },
+      {
+        "category": "utilities",
+        "total_count": 1915,
+        "fraud_count": 0,
+        "fraud_rate": 0.0
+      },
+      {
+        "category": "travel",
+        "total_count": 1744,
+        "fraud_count": 0,
+        "fraud_rate": 0.0
+      }
+    ],
+    "device_type": [
+      {
+        "category": "desktop",
+        "total_count": 7807,
+        "fraud_count": 262,
+        "fraud_rate": 0.03356
+      },
+      {
+        "category": "tablet",
+        "total_count": 4010,
+        "fraud_count": 129,
+        "fraud_rate": 0.03217
+      },
+      {
+        "category": "bot_emulator",
+        "total_count": 129,
+        "fraud_count": 129,
+        "fraud_rate": 1.0
+      },
+      {
+        "category": "mobile",
+        "total_count": 8054,
+        "fraud_count": 40,
+        "fraud_rate": 0.00497
+      }
+    ]
+  },
+  "payment_method_breakdown": [
+    {
+      "category": "credit_card",
+      "total_count": 9502,
+      "fraud_count": 339,
+      "fraud_rate": 0.03568
+    },
+    {
+      "category": "wire_transfer",
+      "total_count": 383,
+      "fraud_count": 89,
+      "fraud_rate": 0.23238
+    },
+    {
+      "category": "crypto_gateway",
+      "total_count": 215,
+      "fraud_count": 63,
+      "fraud_rate": 0.29302
+    },
+    {
+      "category": "digital_wallet",
+      "total_count": 4562,
+      "fraud_count": 51,
+      "fraud_rate": 0.01118
+    },
+    {
+      "category": "debit_card",
+      "total_count": 5338,
+      "fraud_count": 18,
+      "fraud_rate": 0.00337
+    }
+  ],
+  "hourly_distribution": [
+    {
+      "hour": 0,
+      "total_count": 253,
+      "fraud_count": 14,
+      "fraud_rate": 0.05534
+    },
+    {
+      "hour": 1,
+      "total_count": 182,
+      "fraud_count": 44,
+      "fraud_rate": 0.24176
+    },
+    {
+      "hour": 2,
+      "total_count": 141,
+      "fraud_count": 42,
+      "fraud_rate": 0.29787
+    },
+    {
+      "hour": 3,
+      "total_count": 159,
+      "fraud_count": 55,
+      "fraud_rate": 0.34591
+    },
+    {
+      "hour": 4,
+      "total_count": 192,
+      "fraud_count": 44,
+      "fraud_rate": 0.22917
+    },
+    {
+      "hour": 5,
+      "total_count": 259,
+      "fraud_count": 23,
+      "fraud_rate": 0.0888
+    },
+    {
+      "hour": 6,
+      "total_count": 382,
+      "fraud_count": 19,
+      "fraud_rate": 0.04974
+    },
+    {
+      "hour": 7,
+      "total_count": 593,
+      "fraud_count": 12,
+      "fraud_rate": 0.02024
+    },
+    {
+      "hour": 8,
+      "total_count": 684,
+      "fraud_count": 17,
+      "fraud_rate": 0.02485
+    },
+    {
+      "hour": 9,
+      "total_count": 940,
+      "fraud_count": 23,
+      "fraud_rate": 0.02447
+    },
+    {
+      "hour": 10,
+      "total_count": 1165,
+      "fraud_count": 24,
+      "fraud_rate": 0.0206
+    },
+    {
+      "hour": 11,
+      "total_count": 1263,
+      "fraud_count": 19,
+      "fraud_rate": 0.01504
+    },
+    {
+      "hour": 12,
+      "total_count": 1391,
+      "fraud_count": 15,
+      "fraud_rate": 0.01078
+    },
+    {
+      "hour": 13,
+      "total_count": 1458,
+      "fraud_count": 7,
+      "fraud_rate": 0.0048
+    },
+    {
+      "hour": 14,
+      "total_count": 1527,
+      "fraud_count": 27,
+      "fraud_rate": 0.01768
+    },
+    {
+      "hour": 15,
+      "total_count": 1478,
+      "fraud_count": 10,
+      "fraud_rate": 0.00677
+    },
+    {
+      "hour": 16,
+      "total_count": 1503,
+      "fraud_count": 23,
+      "fraud_rate": 0.0153
+    },
+    {
+      "hour": 17,
+      "total_count": 1469,
+      "fraud_count": 16,
+      "fraud_rate": 0.01089
+    },
+    {
+      "hour": 18,
+      "total_count": 1277,
+      "fraud_count": 18,
+      "fraud_rate": 0.0141
+    },
+    {
+      "hour": 19,
+      "total_count": 1157,
+      "fraud_count": 28,
+      "fraud_rate": 0.0242
+    },
+    {
+      "hour": 20,
+      "total_count": 937,
+      "fraud_count": 11,
+      "fraud_rate": 0.01174
+    },
+    {
+      "hour": 21,
+      "total_count": 718,
+      "fraud_count": 25,
+      "fraud_rate": 0.03482
+    },
+    {
+      "hour": 22,
+      "total_count": 477,
+      "fraud_count": 3,
+      "fraud_rate": 0.00629
+    },
+    {
+      "hour": 23,
+      "total_count": 395,
+      "fraud_count": 41,
+      "fraud_rate": 0.1038
+    }
+  ],
+  "suspicious_patterns": [
+    "Elevated fraud concentration at hour 03:00 (34.59% vs 2.80% overall baseline).",
+    "Higher average transaction amount in fraud ($523.89 vs $100.78 genuine, 5.20x).",
+    "Elevated fraud rate in payment_method='crypto_gateway' (29.30%, 63/215 txns).",
+    "Elevated fraud rate in merchant_category='digital_goods' (16.55%, 233/1408 txns).",
+    "Elevated fraud rate in device_type='bot_emulator' (100.00%, 129/129 txns).",
+    "Strongest linear target correlations: amount (+0.470)."
+  ]
+}

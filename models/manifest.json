@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "artifact_filename": "sentinel_model_bundle.joblib",
+  "sha256": "e5c4a327029f41974ccbb92c62261e98b379bdd4f4e279e93951747917a80d4b",
+  "size_bytes": 6650134,
+  "model_version": "v20261225.115243",
+  "model_name": "XGBoost",
+  "algorithm": "XGBClassifier",
+  "calibration_method": "sigmoid",
+  "shadow_model_name": "LightGBM",
+  "mlflow_run_id": "aa9121a2a0ef480cb413e97037c1fccb",
+  "dataset_fingerprint": {
+    "dataset_name": "operational_transactions_demo",
+    "content_sha256": "a8694493484065058a7bd0f7a3d68b5fe1309ba77e29111d74faf42bebdddad1",
+    "schema_hash": "8381fcab6c561061",
+    "row_count": 20000,
+    "column_count": 17,
+    "positive_count": 560,
+    "positive_rate": 0.028,
+    "timestamp_min": "2026-10-01T00:07:54.839159+00:00",
+    "timestamp_max": "2026-11-14T23:58:26.555612+00:00",
+    "sample_probe_indices": [
+      0,
+      5000,
+      10000,
+      15000,
+      19999
+    ]
+  },
+  "created_at": "2026-12-25T11:53:04.749643+00:00"
+}

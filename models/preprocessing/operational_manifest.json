@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-18T09:07:04.235307+00:00",
+  "dataset_type": "operational",
+  "dataset_name": "operational_transactions_demo",
+  "is_synthetic": true,
+  "cleaning_summary": {
+    "initial_rows": 6012,
+    "cleaned_rows": 6000,
+    "duplicates_or_invalid_removed": 12
+  },
+  "split_sizes": {
+    "train": 3600,
+    "validation": 1200,
+    "test": 1200
+  },
+  "train_imbalance": {
+    "total": 3600,
+    "positive_fraud": 86,
+    "negative_genuine": 3514,
+    "fraud_rate": 0.023889,
+    "imbalance_ratio": 40.86,
+    "recommended_scale_pos_weight": 40.86
+  },
+  "val_fraud_rate": 0.036667,
+  "test_fraud_rate": 0.031667,
+  "outlier_counts_train": {
+    "amount": 100
+  },
+  "feature_selection": {
+    "selected_count": 22,
+    "selected_features": [
+      "is_international_ip_mismatch",
+      "amount_vs_customer_avg_ratio",
+      "tx_amount_log",
+      "amount",
+      "amount_is_outlier",
+      "amount_zscore_customer",
+      "device_type",
+      "is_new_location",
+      "merchant_category_freq",
+      "merchant_category",
+      "spending_velocity_ratio_7d_vs_30d",
+      "is_new_ip_prefix",
+      "amount_vs_payment_method_ratio",
+      "time_since_last_tx_hours",
+      "payment_method_freq",
+      "payment_method",
+      "amount_exceeds_customer_max",
+      "hour_of_day",
+      "tx_count_last_24h",
+      "tx_count_last_1h",
+      "is_unusual_hour",
+      "is_new_device"
+    ],
+    "dropped_low_variance": [
+      "is_micro_amount"
+    ],
+    "dropped_collinear": [
+      "amount_zscore_train",
+      "outlier_feature_count"
+    ],
+    "dropped_low_mi": [
+      "hour_cos",
+      "is_night_tx",
+      "prior_tx_count",
+      "failed_attempts_last_24h",
+      "is_round_amount",
+      "hour_sin",
+      "has_customer_history",
+      "day_of_week",
+      "is_weekend"
+    ],
+    "top_mi_scores": {
+      "is_international_ip_mismatch": 0.059676,
+      "amount_vs_customer_avg_ratio": 0.05355,
+      "tx_amount_log": 0.049705,
+      "amount": 0.049693,
+      "amount_zscore_train": 0.049269,
+      "amount_is_outlier": 0.039529,
+      "outlier_feature_count": 0.039096,
+      "amount_zscore_customer": 0.038581,
+      "device_type": 0.036054,
+      "is_new_location": 0.032979,
+      "merchant_category_freq": 0.032945,
+      "merchant_category": 0.030556,
+      "spending_velocity_ratio_7d_vs_30d": 0.029073,
+      "is_new_ip_prefix": 0.026872,
+      "amount_vs_payment_method_ratio": 0.025478
+    }
+  },
+  "output_shapes": {
+    "X_train": [
+      3600,
+      22
+    ],
+    "X_val": [
+      1200,
+      22
+    ],
+    "X_test": [
+      1200,
+      22
+    ]
+  },
+  "smote_in_cv_verification": {
+    "n_splits": 5,
+    "folds": [
+      {
+        "fold": 1,
+        "train_fold_rows": 2880,
+        "val_fold_rows": 720,
+        "val_fold_positives": 17,
+        "pr_auc": 0.99118,
+        "roc_auc": 0.99975,
+        "precision": 0.85,
+        "recall": 1.0,
+        "f1": 0.91892
+      },
+      {
+        "fold": 2,
+        "train_fold_rows": 2880,
+        "val_fold_rows": 720,
+        "val_fold_positives": 17,
+        "pr_auc": 0.81782,
+        "roc_auc": 0.95423,
+        "precision": 0.8,
+        "recall": 0.70588,
+        "f1": 0.75
+      },
+      {
+        "fold": 3,
+        "train_fold_rows": 2880,
+        "val_fold_rows": 720,
+        "val_fold_positives": 17,
+        "pr_auc": 0.96895,
+        "roc_auc": 0.99841,
+        "precision": 0.69565,
+        "recall": 0.94118,
+        "f1": 0.8
+      },
+      {
+        "fold": 4,
+        "train_fold_rows": 2880,
+        "val_fold_rows": 720,
+        "val_fold_positives": 17,
+        "pr_auc": 0.94084,
+        "roc_auc": 0.99808,
+        "precision": 0.66667,
+        "recall": 0.94118,
+        "f1": 0.78049
+      },
+      {
+        "fold": 5,
+        "train_fold_rows": 2880,
+        "val_fold_rows": 720,
+        "val_fold_positives": 18,
+        "pr_auc": 0.86124,
+        "roc_auc": 0.97942,
+        "precision": 0.8,
+        "recall": 0.88889,
+        "f1": 0.84211
+      }
+    ],
+    "mean_pr_auc": 0.91601,
+    "mean_roc_auc": 0.98598,
+    "mean_f1": 0.8183
+  },
+  "saved_pipeline_path": "C:\\Users\\ishan\\OneDrive\\Desktop\\fraud detection system\\models\\preprocessing\\operational_preprocessor.joblib"
+}

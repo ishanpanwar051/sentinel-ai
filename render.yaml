@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: sentinel-ai-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/render/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    envVars:
+      - key: ENVIRONMENT
+        value: development
+      - key: DEMO_MODE
+        value: "true"
+      - key: SEED_DEMO_USERS
+        value: "true"
+      - key: DATABASE_URL
+        value: sqlite+aiosqlite:////app/data/sentinel_cloud.db
+      - key: MLFLOW_TRACKING_URI
+        value: sqlite:////app/data/mlflow.db
+      - key: MODEL_ARTIFACTS_DIR
+        value: /app/models
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: http://localhost:5173,http://127.0.0.1:5173,http://localhost:8501,http://127.0.0.1:8501
+      - key: CORS_ORIGIN_REGEX
+        value: ^https://sentinel-ai.*\.vercel\.app$

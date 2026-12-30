@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-25T12:01:01.300607+00:00",
+  "environment": "local_python_3.12_cpu_only_sqlite_aiosqlite_inmemory_redis",
+  "model_inference": {
+    "bundle_load_ms": 2574.59,
+    "throughput_tx_per_sec": 11.14,
+    "single_tx_latency": {
+      "n": 25,
+      "mean_ms": 89.59,
+      "p50_ms": 88.98,
+      "p95_ms": 106.88,
+      "max_ms": 120.66
+    }
+  },
+  "api_latency": {
+    "get_health": {
+      "n": 20,
+      "mean_ms": 66.48,
+      "p50_ms": 16.09,
+      "p95_ms": 71.14,
+      "max_ms": 1019.29
+    },
+    "post_transactions_analyze": {
+      "n": 20,
+      "mean_ms": 155.04,
+      "p50_ms": 149.5,
+      "p95_ms": 179.07,
+      "max_ms": 256.59
+    },
+    "get_transactions_list": {
+      "n": 20,
+      "mean_ms": 69.32,
+      "p50_ms": 59.85,
+      "p95_ms": 89.57,
+      "max_ms": 207.52
+    }
+  },
+  "concurrency": {
+    "concurrent_25_reads": {
+      "requests": 25,
+      "success_count": 25,
+      "wall_time_ms": 1521.22,
+      "throughput_req_per_sec": 16.43
+    },
+    "concurrent_12_analyze": {
+      "requests": 12,
+      "success_count": 12,
+      "wall_time_ms": 1974.01,
+      "throughput_req_per_sec": 6.08
+    }
+  },
+  "database_queries": {
+    "list_prior_for_customer": {
+      "n": 20,
+      "mean_ms": 5.91,
+      "p50_ms": 5.66,
+      "p95_ms": 10.16,
+      "max_ms": 11.37
+    },
+    "list_paginated_25": {
+      "n": 20,
+      "mean_ms": 46.64,
+      "p50_ms": 45.99,
+      "p95_ms": 58.02,
+      "max_ms": 63.37
+    },
+    "get_by_transaction_id_detail": {
+      "n": 20,
+      "mean_ms": 17.71,
+      "p50_ms": 18.44,
+      "p95_ms": 22.12,
+      "max_ms": 32.89
+    }
+  },
+  "memory_usage": {
+    "rss_before_model_mb": 221.08,
+    "rss_after_model_load_mb": 346.39,
+    "rss_after_benchmarks_mb": 425.01,
+    "tracemalloc_peak_python_heap_mb": 57.79
+  }
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "feature": "is_international_ip_mismatch",
+    "label": "Cross-border location / home country mismatch",
+    "mean_abs_shap": 0.119485,
+    "mean_signed_shap": -0.105988
+  },
+  {
+    "feature": "merchant_category",
+    "label": "Merchant category profile",
+    "mean_abs_shap": 0.087703,
+    "mean_signed_shap": -0.071557
+  },
+  {
+    "feature": "amount_vs_customer_avg_ratio",
+    "label": "Unusual transaction amount vs customer average",
+    "mean_abs_shap": 0.064197,
+    "mean_signed_shap": -0.059375
+  },
+  {
+    "feature": "amount",
+    "label": "Transaction amount",
+    "mean_abs_shap": 0.043045,
+    "mean_signed_shap": -0.037947
+  },
+  {
+    "feature": "tx_amount_log",
+    "label": "Log-scaled transaction amount",
+    "mean_abs_shap": 0.041608,
+    "mean_signed_shap": -0.037198
+  },
+  {
+    "feature": "amount_zscore_customer",
+    "label": "Amount Z-score relative to customer baseline",
+    "mean_abs_shap": 0.040137,
+    "mean_signed_shap": -0.03696
+  },
+  {
+    "feature": "is_unusual_hour",
+    "label": "Unusual transaction timing vs customer routine",
+    "mean_abs_shap": 0.019181,
+    "mean_signed_shap": -0.012658
+  },
+  {
+    "feature": "time_since_last_tx_hours",
+    "label": "Time elapsed since previous transaction",
+    "mean_abs_shap": 0.019087,
+    "mean_signed_shap": -0.017855
+  },
+  {
+    "feature": "is_new_location",
+    "label": "Unusual transaction location",
+    "mean_abs_shap": 0.018623,
+    "mean_signed_shap": -0.013797
+  },
+  {
+    "feature": "spending_velocity_ratio_7d_vs_30d",
+    "label": "Sudden spending behaviour change (7d vs 30d)",
+    "mean_abs_shap": 0.012527,
+    "mean_signed_shap": -0.012527
+  },
+  {
+    "feature": "payment_method",
+    "label": "Payment method risk profile",
+    "mean_abs_shap": 0.012508,
+    "mean_signed_shap": -0.01221
+  },
+  {
+    "feature": "hour_cos",
+    "label": "Cyclical time-of-day (cos)",
+    "mean_abs_shap": 0.010415,
+    "mean_signed_shap": -0.010259
+  },
+  {
+    "feature": "amount_exceeds_customer_max",
+    "label": "Transaction exceeds historical customer maximum",
+    "mean_abs_shap": 0.008297,
+    "mean_signed_shap": -0.007116
+  },
+  {
+    "feature": "device_type",
+    "label": "Device class / automation risk",
+    "mean_abs_shap": 0.006988,
+    "mean_signed_shap": -0.006822
+  },
+  {
+    "feature": "hour_of_day",
+    "label": "Hour of day (UTC)",
+    "mean_abs_shap": 0.006832,
+    "mean_signed_shap": -0.006231
+  },
+  {
+    "feature": "is_new_ip_prefix",
+    "label": "Unfamiliar IP network prefix",
+    "mean_abs_shap": 0.006269,
+    "mean_signed_shap": -0.004796
+  },
+  {
+    "feature": "failed_attempts_last_24h",
+    "label": "Multiple recent failed transactions",
+    "mean_abs_shap": 0.005681,
+    "mean_signed_shap": -0.004525
+  },
+  {
+    "feature": "is_night_tx",
+    "label": "Late-night / off-hours indicator",
+    "mean_abs_shap": 0.005009,
+    "mean_signed_shap": -0.003682
+  },
+  {
+    "feature": "is_new_device",
+    "label": "Unfamiliar / new device usage",
+    "mean_abs_shap": 0.004329,
+    "mean_signed_shap": -0.003714
+  },
+  {
+    "feature": "day_of_week",
+    "label": "Day of week",
+    "mean_abs_shap": 0.003884,
+    "mean_signed_shap": -0.003884
+  },
+  {
+    "feature": "tx_count_last_1h",
+    "label": "High transaction frequency (1-hour window)",
+    "mean_abs_shap": 0.003354,
+    "mean_signed_shap": -0.002793
+  },
+  {
+    "feature": "hour_sin",
+    "label": "Cyclical time-of-day (sin)",
+    "mean_abs_shap": 0.002411,
+    "mean_signed_shap": -0.002395
+  },
+  {
+    "feature": "tx_count_last_24h",
+    "label": "Transaction frequency (24-hour window)",
+    "mean_abs_shap": 0.00207,
+    "mean_signed_shap": -0.002047
+  },
+  {
+    "feature": "prior_tx_count",
+    "label": "Prior customer transaction count",
+    "mean_abs_shap": 0.001224,
+    "mean_signed_shap": -0.000918
+  },
+  {
+    "feature": "is_weekend",
+    "label": "Weekend transaction indicator",
+    "mean_abs_shap": 0.00033,
+    "mean_signed_shap": -0.00033
+  },
+  {
+    "feature": "has_customer_history",
+    "label": "Customer history availability",
+    "mean_abs_shap": 3e-06,
+    "mean_signed_shap": 3e-06
+  }
+]

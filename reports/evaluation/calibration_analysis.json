@@ -1,0 +1,77 @@
+{
+  "selected_calibration_method": "isotonic",
+  "validation_oof_comparison": {
+    "uncalibrated": {
+      "val_brier_score": 0.00392,
+      "val_ece": 0.00667
+    },
+    "sigmoid": {
+      "val_brier_score": 0.00389,
+      "val_ece": 0.00593
+    },
+    "isotonic": {
+      "val_brier_score": 0.00354,
+      "val_ece": 0.00149
+    }
+  },
+  "test_uncalibrated": {
+    "brier_score": 0.00345,
+    "ece": 0.00912
+  },
+  "test_calibrated": {
+    "brier_score": 0.00249,
+    "ece": 0.00215
+  },
+  "brier_improvement": 0.00096,
+  "ece_improvement": 0.00697,
+  "reliability_curves": {
+    "uncalibrated": {
+      "mean_predicted": [
+        0.0033,
+        0.142,
+        0.2408,
+        0.3471,
+        0.4285,
+        0.5568,
+        0.6698,
+        0.762,
+        0.8579,
+        0.9577
+      ],
+      "fraction_positive": [
+        0.0008,
+        0.0222,
+        0.0556,
+        0.5,
+        0.3333,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "calibrated": {
+      "mean_predicted": [
+        0.0013,
+        0.1555,
+        0.2353,
+        0.5,
+        0.6,
+        0.663,
+        0.8238,
+        0.9993
+      ],
+      "fraction_positive": [
+        0.001,
+        0.1,
+        0.5,
+        0.2,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
